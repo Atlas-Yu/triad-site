@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Triad: Privacy Policy</title>
+<!-- Plain static page: no script, no font, no image, no request to any other site.
+     Kept in game-one/site/ and published, unchanged, at the root of Atlas-Yu/triad-site (docs/plans/day6-b-store-kit.md).
+     Every sentence about an ad partner's data is preceded by a comment naming the saved page it rests on,
+     in game-one/docs/platform/. This page is not legal advice. -->
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; line-height: 1.55;
+         max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; color: #1d1f26; background: #ffffff; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  p.meta { color: #555b66; margin-top: 0; }
+  li { margin-bottom: 0.4rem; }
+  a { color: #1f4fb5; }
+</style>
+</head>
+<body>
+<h1>Triad: Privacy Policy</h1>
+<p class="meta">Effective December 1, 2026. Triad is published by Ondulee Studios LLC.</p>
+
+<h2>In short</h2>
+<ul>
+  <li>The game keeps your scores and settings on your phone. It has no account and sends none of it to us.</li>
+  <!-- source: docs/platform/levelplay-legal-apple-privacy-questionnaire.md; docs/platform/unity-ads-apple-privacy-survey.md; docs/platform/sdk-privacy-manifests-ios-pods.md -->
+  <li>The game shows one kind of ad: a video you choose to watch when the board fills. The companies that supply that ad collect some data about your device. They are listed below.</li>
+  <!-- source: docs/platform/levelplay-unity-regulation-settings.md (LevelPlayPrivacySettings.SetCCPA); docs/decisions.md, 2026-11-30, D4 -->
+  <li>"Do not sell or share my personal information" is switched on for every player.</li>
+  <li>The game is not directed to children.</li>
+</ul>
+
+<h2>What the game itself stores</h2>
+<p>The game stores, on your phone only: the game in play, your best score, your best tile, your number of wins, your fewest moves to win, how many games you have started, whether you have seen the first board, and whether sound is on. It uses this to resume your game and show your records. The game does not send this to Ondulee Studios or to anyone else, and we cannot see it. Deleting the app deletes it.</p>
+
+<h2>The ads, and the companies that supply them</h2>
+<!-- source: docs/design/ads-brief.md, section 1; docs/platform/levelplay-legal-apple-privacy-questionnaire.md; docs/platform/unity-ads-apple-privacy-survey.md; docs/platform/sdk-privacy-manifests-ios-pods.md -->
+<p>When the board fills, the game may offer a video ad. If you choose to watch it, you can remove one tile and keep playing. There are no other ads. The ad is supplied by the companies below, whose software is built into the app. They collect data about your device for advertising, as each describes in its own statement. The lists below repeat what each company says it collects; they are their statements, not ours.</p>
+
+<p><strong>Unity LevelPlay and ironSource</strong> (Unity Technologies). LevelPlay picks which ad network shows an ad; its software is ironSource's.</p>
+<ul>
+  <!-- source: docs/platform/levelplay-legal-apple-privacy-questionnaire.md (and its copy, docs/platform/is-ads-legal-apple-privacy-questionnaire.md) -->
+  <li>Unity says the LevelPlay SDK collects your device's advertising identifier, used for tracking, for third-party advertising.</li>
+  <!-- source: docs/platform/levelplay-legal-apple-privacy-questionnaire.md -->
+  <li>It says the SDK also collects data about the ads you see, performance data, and, when ad networks share it, data about how you use the app, all for third-party advertising and not for tracking.</li>
+  <!-- source: docs/platform/levelplay-legal-apple-privacy-questionnaire.md -->
+  <li>It says the SDK does not collect your contact details, location, contacts, photos, health, financial or browsing data.</li>
+  <!-- source: docs/platform/unity-ironsource-ads-sunset-faq.md -->
+  <li>Unity says ironSource's own ad network stops delivering ads on December 31, 2026; LevelPlay continues.</li>
+</ul>
+
+<p><strong>Unity Ads</strong> (Unity Technologies), the ad network that supplies the videos.</p>
+<ul>
+  <!-- source: docs/platform/unity-ads-apple-privacy-survey.md -->
+  <li>Unity says, in a statement it dates August 2021, that the Unity Ads SDK collects your device's advertising identifier, linked to you and used for third-party advertising, tracking and analytics.</li>
+  <!-- source: docs/platform/unity-ads-apple-privacy-survey.md -->
+  <li>It says the SDK also collects your approximate location at country level, a user ID, purchase history, data about the ads you see and how you use the app, performance data such as start-up speed, and device details such as language, make, model, screen size and connection type.</li>
+  <!-- source: docs/platform/unity-ads-apple-privacy-survey.md -->
+  <li>It says Unity Ads may collect the content of a report if you report an ad through it.</li>
+  <!-- source: docs/platform/unity-ads-apple-privacy-survey.md -->
+  <li>It says the SDK does not collect your precise location, contact details, contacts, photos, health or financial data.</li>
+  <!-- source: docs/platform/unity-game-player-and-app-user-privacy-policy.md, section 7A and "How to exercise your Privacy Rights", item 2 -->
+  <li>Unity says that, depending on the tools in the app, inside a Unity ad you can tap its Data Privacy icon to see the data about your device from this app, to opt out of some personalized ads, and to ask for that data to be deleted.</li>
+</ul>
+
+<p><strong>ironSource Ad Quality SDK</strong> (Unity Technologies), which lets us check which ads were shown in the game.</p>
+<ul>
+  <!-- source: docs/platform/sdk-privacy-manifests-ios-pods.md (the SDK's own privacy manifest, version 9.12.1) -->
+  <li>The SDK's own privacy declaration lists a device identifier, performance data and other diagnostic data, not linked to you and not used for tracking, for analytics and for the app's functionality.</li>
+  <!-- source: docs/platform/unity-advertising-additional-terms.md, 4.1.6 -->
+  <li>Unity says the Ad Quality platform uses data from the app and from the ad services in it, to let the publisher monitor the ads shown.</li>
+</ul>
+
+<p>Each company's own policy: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>, which covers Unity Ads, Unity LevelPlay and Unity's affiliate ironSource. <!-- source: docs/platform/unity-game-player-and-app-user-privacy-policy.md, sections 2, 4 and 13 --> To ask one of these companies about the data it holds, use the contact details in that policy.</p>
+
+<h2>Your tracking choice</h2>
+<p>After your first game, your iPhone asks whether Triad may track you. If you tap Allow, the ad companies above can read your device's advertising identifier and use it to choose ads for you. If you tap Ask App Not to Track, they cannot read it. <!-- source: docs/platform/apple-user-privacy-and-data-use.md --> The game, the ad offer and its reward work the same either way, and once you have answered, the game does not ask again. You can change your choice at any time in Settings &gt; Privacy &amp; Security &gt; Tracking. <!-- source: docs/platform/apple-app-tracking-transparency.md --></p>
+
+<h2>Do not sell or share</h2>
+<p>The game tells the ad software, before it starts, not to sell or share personal information, for every player, wherever they live. <!-- source: docs/platform/levelplay-unity-regulation-settings.md (LevelPlayPrivacySettings.SetCCPA); docs/decisions.md, 2026-11-30, D4 --> You do not need to do anything for this.</p>
+
+<h2>Children</h2>
+<!-- source: docs/design/ads-brief.md, section 3, "Children"; docs/platform/levelplay-legal-child-directed-apps.md -->
+<p>Triad is not directed to children and is not in the App Store's Kids category. We do not knowingly collect information from children.</p>
+
+<h2>Where the game is offered</h2>
+<p>Triad is offered on the App Store in the United States only.</p>
+
+<h2>Questions, and deleting data</h2>
+<!-- source: docs/platform/unity-game-player-and-app-user-privacy-policy.md, "How to exercise your Privacy Rights", item 2 -->
+<p>We hold no data about you: the game's own data stays on your phone, and deleting the app deletes it. For any question about privacy in Triad, write to <a href="mailto:support@onduleestudios.com">support@onduleestudios.com</a>. To ask an ad company for the data it holds, or to have it deleted, use the Data Privacy icon in a Unity ad or the contact details in Unity's policy above.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+<h2>Who we are</h2>
+<p>Ondulee Studios LLC, publisher of Triad. Contact: <a href="mailto:support@onduleestudios.com">support@onduleestudios.com</a>.</p>
+</body>
+</html>
