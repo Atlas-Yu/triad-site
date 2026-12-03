@@ -33,11 +33,13 @@
 </ul>
 
 <h2>What the game itself stores</h2>
-<p>The game stores, on your phone only: the game in play and your records as they were when it began, your best score, your best tile, your number of wins, your fewest moves to win, how far you are in learning the first moves, and whether sound is on. It uses this to resume your game and show your records. The game does not send this to Ondulee Studios or to anyone else, and we cannot see it. Deleting the app deletes it.</p>
+<p>The game stores on your phone: the game in play and your records as they were when it began, your best score, your best tile, your number of wins, your fewest moves to win, how far you are in learning the first moves, and whether sound is on. It uses this to resume your game and show your records. The game does not send this to Ondulee Studios or to anyone else, and we cannot see it. If your iPhone backs up to iCloud, the backup can include it. <!-- source: docs/platform/apple-optimizing-data-for-icloud-backup.md --> Deleting the app deletes it from your phone.</p>
 
 <h2>The ads, and the companies that supply them</h2>
 <!-- source: docs/design/ads-brief.md, "Day 8: the interstitial"; docs/platform/levelplay-unity-interstitial-ads.md; docs/platform/levelplay-legal-apple-privacy-questionnaire.md; docs/platform/unity-ads-apple-privacy-survey.md; docs/platform/sdk-privacy-manifests-ios-pods.md -->
 <p>When a game ends, the game may play one full-screen ad before the next game. It never plays an ad during a game, and there are no other ads. The ad is supplied by the companies below, whose software is built into the app. They collect data about your device for advertising, as each describes in its own statement. The lists below repeat what each company says it collects; they are their statements, not ours.</p>
+<!-- source: docs/decisions.md, 2026-12-03, Day 8 Part D: the names of the keys and files on the iPhone -->
+<p>This software also keeps data of its own on your phone, such as identifiers it makes itself, settings and parts of ads. The game does not use that data.</p>
 
 <p><strong>Unity LevelPlay and ironSource</strong> (Unity Technologies). LevelPlay picks which ad network shows an ad; its software is ironSource's.</p>
 <ul>
@@ -47,6 +49,8 @@
   <li>It says the SDK also collects data about the ads you see, performance data, and, when ad networks share it, data about how you use the app, all for third-party advertising and not for tracking.</li>
   <!-- source: docs/platform/levelplay-legal-apple-privacy-questionnaire.md -->
   <li>It says the SDK does not collect your contact details, location, contacts, photos, health, financial or browsing data.</li>
+  <!-- source: docs/reviews/day8-security.md, M2 (the SDK itself, version 9.8.0); docs/platform/levelplay-legal-apple-privacy-questionnaire.md -->
+  <li>Unity's statement does not list crash reports, but the SDK in this app can send them to Unity. If the app crashes, a report can hold the time, the reason, the code that was running, your device's language and system version, the app's version and the type of network.</li>
   <!-- source: docs/platform/unity-ironsource-ads-sunset-faq.md -->
   <li>Unity says ironSource's own ad network stops delivering ads on December 31, 2026; LevelPlay continues.</li>
 </ul>
@@ -89,8 +93,9 @@
 <p>Triad is offered on the App Store in the United States only.</p>
 
 <h2>Questions, and deleting data</h2>
+<p>The game sends us nothing, so we hold no data about you unless you write to us. If you do, we have your email address and what you send, and we use them only to answer you and to look into what you report. Write to the same address to have them deleted. GitHub hosts this page and our support page, and says it logs the IP address of each visitor for security. <!-- source: docs/platform/github-pages-what-is.md, "Data collection" --></p>
 <!-- source: docs/platform/unity-game-player-and-app-user-privacy-policy.md, "How to exercise your Privacy Rights", item 2 -->
-<p>We hold no data about you: the game's own data stays on your phone, and deleting the app deletes it. For any question about privacy in Triad, write to <a href="mailto:support@onduleestudios.com">support@onduleestudios.com</a>. To ask an ad company for the data it holds, or to have it deleted, use the Data Privacy icon in a Unity ad or the contact details in Unity's policy above.</p>
+<p>For any question about privacy in Triad, write to <a href="mailto:support@onduleestudios.com">support@onduleestudios.com</a>. To ask an ad company for the data it holds, or to have it deleted, use the Data Privacy icon in a Unity ad or the contact details in Unity's policy above.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be posted on this page with a new date.</p>
